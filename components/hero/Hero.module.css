@@ -1,0 +1,138 @@
+.hero {
+  padding: calc(64px + clamp(48px, 9vw, 110px)) 0 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background:
+    radial-gradient(ellipse 900px 500px at 78% 8%, rgba(200, 169, 110, 0.07), transparent 60%),
+    radial-gradient(ellipse 700px 500px at 10% 90%, rgba(143, 180, 158, 0.05), transparent 60%);
+  pointer-events: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(24px, 6vw, 60px);
+  align-items: center;
+  position: relative;
+}
+
+@media (max-width: 980px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid > :last-child {
+    order: -1;
+    max-width: 380px;
+    margin: 0 auto 8px;
+  }
+}
+
+.copy h1 {
+  font-size: clamp(40px, 6.4vw, 72px);
+  line-height: 1.02;
+  margin-top: 20px;
+  color: var(--text);
+}
+
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2px;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
+}
+
+.sub {
+  font-size: clamp(16px, 1.6vw, 19px);
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 46ch;
+  margin: 24px 0 0;
+}
+
+.sub em {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--text);
+}
+
+.facts {
+  margin: 36px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+  max-width: 52ch;
+}
+
+.facts > div {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 14px;
+  font-size: 13.5px;
+  color: var(--text);
+}
+
+.label {
+  font-family: var(--mono);
+  color: var(--muted2);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  padding-top: 2px;
+}
+
+.cta {
+  display: flex;
+  gap: 14px;
+  margin-top: 36px;
+  flex-wrap: wrap;
+}
+
+.scroll {
+  position: absolute;
+  left: var(--gutter);
+  bottom: 18px;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: var(--muted2);
+  writing-mode: vertical-rl;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.scroll::after {
+  content: "";
+  width: 1px;
+  height: 34px;
+  background: var(--muted2);
+}
+
+@media (max-width: 980px) {
+  .scroll {
+    display: none;
+  }
+}

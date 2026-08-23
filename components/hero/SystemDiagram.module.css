@@ -1,0 +1,74 @@
+.heroSystem {
+  position: relative;
+}
+
+.inner {
+  position: relative;
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.box {
+  fill: var(--bg2);
+  stroke: var(--border3);
+  stroke-width: 1;
+}
+
+.boxCore {
+  stroke: var(--accent);
+  stroke-opacity: 0.55;
+}
+
+.label {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  fill: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+.labelCore {
+  fill: var(--text);
+}
+
+.edge {
+  stroke: var(--border2);
+  stroke-width: 1;
+  fill: none;
+  transition: stroke 0.2s ease;
+}
+
+.nodeClickable {
+  cursor: pointer;
+}
+
+.nodeClickable:hover .box,
+.nodeClickable:focus-visible .box {
+  stroke: var(--accent);
+  stroke-opacity: 1;
+  outline: none;
+}
+
+.nodeClickable:hover .label,
+.nodeClickable:focus-visible .label {
+  fill: var(--text);
+}
+
+.packet {
+  fill: var(--accent);
+}
+
+.packetAlt {
+  fill: var(--accent2);
+}
+
+.caption {
+  margin-top: 14px;
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  color: var(--muted2);
+  text-align: center;
+}

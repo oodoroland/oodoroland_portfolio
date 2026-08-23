@@ -1,0 +1,40 @@
+# Migration progress
+
+Tracking the port of `portfolio.html` (static reference, kept untracked in
+the working tree) into the Next.js app. One checked box = one commit.
+
+- [x] **1. Layout shell + nav + hero** — fonts (`next/font/google`), design
+      tokens in `globals.css`, `ui/Container`, `ui/Button`, `layout/SiteNav`
+      (mobile menu, scroll progress, active-link highlight), `hero/Hero` +
+      `hero/SystemDiagram` (SVG request-lifecycle diagram with cursor
+      parallax and click-to-navigate via `lib/navigation-events`).
+- [ ] **2. About** — intro copy + "working notes" side panel. Introduces the
+      `ui/Section` primitive (numbered header + lede + content grid) reused
+      by every section from here on.
+- [ ] **3. Experience** — commit-log master/detail (job list + detail pane),
+      animated counters.
+- [ ] **4. Selected work** — case-study carousel (ticks, prev/next, swipe,
+      keyboard arrows).
+- [ ] **5. Engineering** — accordion stack of skill layers, wired to the
+      hero diagram's click-to-navigate events.
+- [ ] **6. Education, résumé, contact, footer**.
+- [ ] **7. Global interaction polish** — scroll-reveal on section entry,
+      magnetic button hover.
+- [ ] **8. Pixel-diff pass** — side-by-side against `portfolio.html` in a
+      browser; fix any spacing/color/type drift.
+
+## Notable decisions
+
+- **Styling: CSS Modules, not Tailwind.** The source design leans on custom
+  properties, `clamp()`, grid, and keyframes that don't map cleanly to
+  utilities. `globals.css` holds only shared tokens/resets; everything else
+  is colocated as `Component.module.css`. Tailwind's `@import` was removed
+  from `globals.css` so its preflight reset doesn't fight ours — the
+  package stays installed but unused.
+- **Fonts** are self-hosted via `next/font/google` (Fraunces w/ `opsz` axis,
+  Public Sans, IBM Plex Mono) instead of the original Google Fonts `<link>`
+  tags — same visual result, no external request.
+- **Cross-component navigation** (hero diagram → engineering accordion /
+  work carousel) uses a tiny `CustomEvent` bus (`lib/navigation-events.ts`)
+  instead of the original's `window.__selectStackLayer` global, so the
+  emitting and listening components stay decoupled.
