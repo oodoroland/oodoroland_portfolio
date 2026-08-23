@@ -7,7 +7,6 @@ export interface ExperienceStat {
 
 export interface ExperienceEntry {
   key: string;
-  hash: string;
   role: string;
   company: string;
   period: string;
@@ -22,7 +21,6 @@ export interface ExperienceEntry {
 export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
   {
     key: "locoomo",
-    hash: "f3a09e2",
     role: "Backend Engineer",
     company: "Locoomo",
     period: "2026 · 2mo",
@@ -39,7 +37,6 @@ export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
   },
   {
     key: "servyst",
-    hash: "8c14d0b",
     role: "Co-Founder & Tech Lead",
     company: "Servyst",
     period: "2025 · now",
@@ -57,7 +54,6 @@ export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
   },
   {
     key: "triibe",
-    hash: "5b7e441",
     role: "Full-Stack Developer",
     company: "TRIIBE",
     period: "2025–26",
@@ -74,7 +70,6 @@ export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
   },
   {
     key: "loubbyai",
-    hash: "2d9a1f6",
     role: "Full-Stack Developer",
     company: "LoubbyAI",
     period: "2025 · 6mo",
@@ -90,7 +85,6 @@ export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
   },
   {
     key: "factory",
-    hash: "0a3c88d",
     role: "Full-Stack Developer",
     company: "The Factory Place",
     period: "2023–24",

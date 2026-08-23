@@ -31,7 +31,6 @@ export function ExperienceLog() {
             className={entry.key === activeKey ? `${styles.row} ${styles.rowActive}` : styles.row}
             onClick={(event) => selectEntry(entry.key, event.currentTarget)}
           >
-            <span className={`${styles.hash} mono`}>{entry.hash}</span>
             <span className={styles.main}>
               <span className={styles.role}>
                 {entry.role} <span className={styles.co}>— {entry.company}</span>
