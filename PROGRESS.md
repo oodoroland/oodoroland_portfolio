@@ -8,7 +8,7 @@ the working tree) into the Next.js app. One checked box = one commit.
       (mobile menu, scroll progress, active-link highlight), `hero/Hero` +
       `hero/SystemDiagram` (SVG request-lifecycle diagram with cursor
       parallax and click-to-navigate via `lib/navigation-events`).
-- [ ] **2. About** — intro copy + "working notes" side panel. Introduces the
+- [x] **2. About** — intro copy + "working notes" side panel. Introduces the
       `ui/Section` primitive (numbered header + lede + content grid) reused
       by every section from here on.
 - [ ] **3. Experience** — commit-log master/detail (job list + detail pane),
