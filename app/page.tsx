@@ -2,6 +2,7 @@ import { About } from "@/components/about/About";
 import { Experience } from "@/components/experience/Experience";
 import { Hero } from "@/components/hero/Hero";
 import { SiteNav } from "@/components/layout/SiteNav";
+import { SelectedWork } from "@/components/work/SelectedWork";
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
       <Hero />
       <About />
       <Experience />
+      <SelectedWork />
     </>
   );
 }
