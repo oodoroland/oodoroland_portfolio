@@ -19,8 +19,9 @@ the working tree) into the Next.js app. One checked box = one commit.
 - [x] **4. Selected work** — case-study carousel (ticks, prev/next, swipe,
       keyboard arrows). Listens on the `lib/navigation-events` bus so the
       hero diagram's "payment provider" node can jump straight to stage 0.
-- [ ] **5. Engineering** — accordion stack of skill layers, wired to the
-      hero diagram's click-to-navigate events.
+- [x] **5. Engineering** — accordion stack of skill layers (measures each
+      panel's natural height for the max-height transition), wired to the
+      hero diagram's click-to-navigate events via `lib/navigation-events`.
 - [ ] **6. Education, résumé, contact, footer**.
 - [ ] **7. Global interaction polish** — scroll-reveal on section entry,
       magnetic button hover.
