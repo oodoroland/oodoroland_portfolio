@@ -22,7 +22,10 @@ the working tree) into the Next.js app. One checked box = one commit.
 - [x] **5. Engineering** — accordion stack of skill layers (measures each
       panel's natural height for the max-height transition), wired to the
       hero diagram's click-to-navigate events via `lib/navigation-events`.
-- [ ] **6. Education, résumé, contact, footer**.
+- [x] **6. Education, résumé, contact, footer** — all static content built
+      on the existing `Section`/`Button`/`Container` primitives, no new
+      client interactivity. Footer's copyright year is computed server-side
+      with `suppressHydrationWarning` rather than a client-only effect.
 - [ ] **7. Global interaction polish** — scroll-reveal on section entry,
       magnetic button hover.
 - [ ] **8. Pixel-diff pass** — side-by-side against `portfolio.html` in a

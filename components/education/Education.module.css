@@ -1,0 +1,36 @@
+.row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 24px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.row:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.period {
+  font-size: 12px;
+  color: var(--muted2);
+  padding-top: 3px;
+}
+
+.row h3 {
+  font-size: 19px;
+  color: var(--text);
+  margin-bottom: 5px;
+}
+
+.row p {
+  font-size: 13.5px;
+  color: var(--muted);
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
