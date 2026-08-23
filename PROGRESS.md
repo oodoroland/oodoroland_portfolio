@@ -11,8 +11,11 @@ the working tree) into the Next.js app. One checked box = one commit.
 - [x] **2. About** — intro copy + "working notes" side panel. Introduces the
       `ui/Section` primitive (numbered header + lede + content grid) reused
       by every section from here on.
-- [ ] **3. Experience** — commit-log master/detail (job list + detail pane),
-      animated counters.
+- [x] **3. Experience** — commit-log master/detail (job list + detail pane),
+      animated counters. Introduces `lib/inline-text.tsx` (`**bold**` /
+      `{{268}}`-counter tokens for content authored in `lib/data/*.ts`) and
+      `ui/Counter` (count-up, animates once per mount, respects reduced
+      motion).
 - [ ] **4. Selected work** — case-study carousel (ticks, prev/next, swipe,
       keyboard arrows).
 - [ ] **5. Engineering** — accordion stack of skill layers, wired to the
