@@ -112,7 +112,7 @@ export function SystemDiagram() {
                 ref={(el) => {
                   nodeRefs.current[index] = el;
                 }}
-                className={node.clickable ? `${styles.node} ${styles.nodeClickable}` : styles.node}
+                className={node.clickable ? styles.nodeClickable : undefined}
                 tabIndex={node.clickable ? 0 : undefined}
                 role={node.clickable ? "link" : undefined}
                 transform={`translate(${node.x},${node.y})`}
