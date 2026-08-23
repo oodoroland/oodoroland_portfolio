@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useInViewOnce } from "@/hooks/useInViewOnce";
+import { cn } from "@/lib/cn";
 import { ENGINEERING_LAYERS } from "@/lib/data/engineering";
 import { onNavigate } from "@/lib/navigation-events";
 import styles from "./EngineeringStack.module.css";
@@ -8,6 +10,7 @@ import styles from "./EngineeringStack.module.css";
 export function EngineeringStack() {
   const [activeKey, setActiveKey] = useState(ENGINEERING_LAYERS[0].key);
   const bodyRefs = useRef<Record<string, HTMLDivElement | null>>({});
+  const { ref, isVisible } = useInViewOnce<HTMLDivElement>();
 
   useEffect(() => {
     function applyHeights() {
@@ -35,7 +38,7 @@ export function EngineeringStack() {
   }
 
   return (
-    <div className={styles.stack}>
+    <div ref={ref} className={cn("reveal", isVisible && "is-in", styles.stack)}>
       {ENGINEERING_LAYERS.map((layer) => {
         const isActive = layer.key === activeKey;
         return (

@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/ui/Section";
 import styles from "./About.module.css";
 
@@ -22,7 +23,7 @@ const WORKING_NOTES = [
 export function About() {
   return (
     <Section id="about" number="§01" title="About">
-      <div className={styles.grid}>
+      <Reveal className={styles.grid}>
         <div className={styles.text}>
           <p>
             I build production systems for startups and growing businesses — end to end. That means{" "}
@@ -57,7 +58,7 @@ export function About() {
             ))}
           </ul>
         </aside>
-      </div>
+      </Reveal>
     </Section>
   );
 }

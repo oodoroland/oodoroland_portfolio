@@ -26,8 +26,12 @@ the working tree) into the Next.js app. One checked box = one commit.
       on the existing `Section`/`Button`/`Container` primitives, no new
       client interactivity. Footer's copyright year is computed server-side
       with `suppressHydrationWarning` rather than a client-only effect.
-- [ ] **7. Global interaction polish** — scroll-reveal on section entry,
-      magnetic button hover.
+- [x] **7. Global interaction polish** — scroll-reveal on section entry
+      (`hooks/useInViewOnce` + `ui/Reveal` for server-component sections;
+      the three already-client sections use the hook directly on their own
+      root) and magnetic button hover (`hooks/useMagnetic`, baked into
+      `ui/Button` so every button gets it for free — this made `Button` a
+      client component).
 - [ ] **8. Pixel-diff pass** — side-by-side against `portfolio.html` in a
       browser; fix any spacing/color/type drift.
 

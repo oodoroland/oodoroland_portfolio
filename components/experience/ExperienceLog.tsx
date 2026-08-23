@@ -2,12 +2,15 @@
 
 import { useState } from "react";
 import { Counter } from "@/components/ui/Counter";
+import { useInViewOnce } from "@/hooks/useInViewOnce";
 import { EXPERIENCE_ENTRIES } from "@/lib/data/experience";
+import { cn } from "@/lib/cn";
 import { InlineText } from "@/lib/inline-text";
 import styles from "./ExperienceLog.module.css";
 
 export function ExperienceLog() {
   const [activeKey, setActiveKey] = useState(EXPERIENCE_ENTRIES[1].key);
+  const { ref, isVisible } = useInViewOnce<HTMLDivElement>();
 
   function selectEntry(key: string, row: HTMLElement) {
     setActiveKey(key);
@@ -17,7 +20,7 @@ export function ExperienceLog() {
   }
 
   return (
-    <div className={styles.shell}>
+    <div ref={ref} className={cn("reveal", isVisible && "is-in", styles.shell)}>
       <div className={styles.list} role="tablist" aria-label="Experience entries">
         {EXPERIENCE_ENTRIES.map((entry) => (
           <button

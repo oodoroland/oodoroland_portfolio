@@ -1,4 +1,8 @@
+"use client";
+
 import type { ReactNode } from "react";
+import { useMagnetic } from "@/hooks/useMagnetic";
+import { cn } from "@/lib/cn";
 import styles from "./Button.module.css";
 
 type ButtonVariant = "primary" | "ghost";
@@ -23,16 +27,16 @@ export function Button({
   icon,
   children,
 }: ButtonProps) {
-  const className = [
+  const ref = useMagnetic<HTMLAnchorElement>();
+  const className = cn(
     styles.btn,
     variant === "primary" ? styles.primary : styles.ghost,
-    size === "compact" ? styles.compact : "",
-  ]
-    .filter(Boolean)
-    .join(" ");
+    size === "compact" && styles.compact
+  );
 
   return (
     <a
+      ref={ref}
       href={href}
       className={className}
       target={external ? "_blank" : undefined}

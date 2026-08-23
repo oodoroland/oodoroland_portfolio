@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/Button";
+import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/ui/Section";
 import styles from "./Resume.module.css";
 
@@ -17,7 +18,7 @@ const ARROW_ICON = (
 export function Resume() {
   return (
     <Section id="resume" number="§06" title="Resume">
-      <div className={styles.panel}>
+      <Reveal className={styles.panel}>
         <div className={styles.left}>
           <h3>Full résumé, one file.</h3>
           <p>
@@ -34,7 +35,7 @@ export function Resume() {
             Download PDF
           </Button>
         </div>
-      </div>
+      </Reveal>
     </Section>
   );
 }

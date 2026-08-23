@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/ui/Section";
 import { CONTACT_LINKS } from "@/lib/data/contact";
 import styles from "./Contact.module.css";
@@ -17,7 +18,7 @@ const ARROW_ICON = (
 export function Contact() {
   return (
     <Section id="contact" number="§07" title="Contact">
-      <div className={styles.grid}>
+      <Reveal className={styles.grid}>
         <p className={styles.lead}>
           Open to remote roles and relocation to Ireland<span className={styles.amp}>.</span> Reach
           out directly.
@@ -37,7 +38,7 @@ export function Contact() {
             </a>
           ))}
         </div>
-      </div>
+      </Reveal>
     </Section>
   );
 }

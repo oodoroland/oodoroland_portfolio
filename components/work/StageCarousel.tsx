@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useInViewOnce } from "@/hooks/useInViewOnce";
+import { cn } from "@/lib/cn";
 import { InlineText } from "@/lib/inline-text";
 import { onNavigate } from "@/lib/navigation-events";
 import { WORK_STAGES } from "@/lib/data/work";
@@ -28,6 +30,7 @@ const ARROW_RIGHT = (
 export function StageCarousel() {
   const [current, setCurrent] = useState(0);
   const touchStartX = useRef<number | null>(null);
+  const { ref, isVisible } = useInViewOnce<HTMLDivElement>();
 
   function go(index: number) {
     setCurrent(((index % TOTAL) + TOTAL) % TOTAL);
@@ -57,7 +60,8 @@ export function StageCarousel() {
 
   return (
     <div
-      className={styles.shell}
+      ref={ref}
+      className={cn("reveal", isVisible && "is-in", styles.shell)}
       tabIndex={0}
       onKeyDown={handleKeyDown}
       onTouchStart={handleTouchStart}
