@@ -112,6 +112,17 @@
   flex-wrap: wrap;
 }
 
+@media (max-width: 600px) {
+  .cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cta > a {
+    justify-content: center;
+  }
+}
+
 .scroll {
   position: absolute;
   left: var(--gutter);
