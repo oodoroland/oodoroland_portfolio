@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useInViewOnce } from "@/hooks/useInViewOnce";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { cn } from "@/lib/cn";
 import { InlineText } from "@/lib/inline-text";
 import { onNavigate } from "@/lib/navigation-events";
@@ -31,9 +32,11 @@ export function StageCarousel() {
   const [current, setCurrent] = useState(0);
   const touchStartX = useRef<number | null>(null);
   const { ref, isVisible } = useInViewOnce<HTMLDivElement>();
+  const reducedMotion = useReducedMotion();
 
   function go(index: number) {
     setCurrent(((index % TOTAL) + TOTAL) % TOTAL);
+    ref.current?.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
   }
 
   useEffect(() => {
@@ -120,6 +123,14 @@ export function StageCarousel() {
                   ))}
                 </div>
               </div>
+            </div>
+            <div className={styles.footNav}>
+              <button type="button" className={styles.footArrow} onClick={() => go(current - 1)}>
+                {ARROW_LEFT} Previous project
+              </button>
+              <button type="button" className={styles.footArrow} onClick={() => go(current + 1)}>
+                Next project {ARROW_RIGHT}
+              </button>
             </div>
           </div>
         ))}
