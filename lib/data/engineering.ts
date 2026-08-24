@@ -24,7 +24,7 @@ export const ENGINEERING_LAYERS: EngineeringLayer[] = [
     number: "02",
     title: "Backend",
     peek: "Node.js · NestJS · JWT · RBAC",
-    intro: "APIs and services that hold up under real traffic — and the auth layer guarding them.",
+    intro: "APIs and services that hold up under real traffic - and the auth layer guarding them.",
     context:
       "The modular-monolith NestJS backend at Locoomo, the escrow-based marketplace API at Servyst, and OAuth/OTP onboarding flows built at LoubbyAI.",
     tags: [
@@ -45,7 +45,7 @@ export const ENGINEERING_LAYERS: EngineeringLayer[] = [
     number: "03",
     title: "Data",
     peek: "PostgreSQL · MongoDB · Redis · PostGIS",
-    intro: "Schemas and queries designed for correctness first, speed second — speed still matters.",
+    intro: "Schemas and queries designed for correctness first, speed second - speed still matters.",
     context:
       "PostGIS-backed proximity search at Locoomo, Redis caching for high-frequency reads at TRIIBE and Servyst, and roughly a 20% API latency reduction through query tuning at The Factory Place.",
     tags: ["PostgreSQL", "MongoDB", "Redis", "PostGIS", "Query Optimisation", "Data Modelling"],
@@ -57,7 +57,7 @@ export const ENGINEERING_LAYERS: EngineeringLayer[] = [
     peek: "Nginx · SSL/TLS · fail2ban · CI/CD",
     intro: "The part most engineers hand off. I provision it, harden it, and carry the pager.",
     context:
-      "Production VPS provisioning and hardening for Servyst, TRIIBE, The Factory Place, and my own client acquisition system — Nginx, SSL/TLS, fail2ban, SSH hardening — with zero downtime incidents to date.",
+      "Production VPS provisioning and hardening for Servyst, TRIIBE, The Factory Place, and my own client acquisition system - Nginx, SSL/TLS, fail2ban, SSH hardening - with zero downtime incidents to date.",
     tags: [
       "VPS Provisioning",
       "Nginx",
@@ -77,7 +77,7 @@ export const ENGINEERING_LAYERS: EngineeringLayer[] = [
     number: "05",
     title: "Architecture",
     peek: "Event sourcing · Outbox · Idempotency",
-    intro: "Decisions that hold up after the demo — enforced in CI, not just in a doc.",
+    intro: "Decisions that hold up after the demo - enforced in CI, not just in a doc.",
     context:
       "The event-sourced order state machine and CI-enforced module boundaries at Locoomo; the escrow release logic and GPT-4o provider-matching system at Servyst; provider-agnostic payment adapters across Paystack, Stripe, and Flutterwave.",
     tags: [

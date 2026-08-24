@@ -17,19 +17,19 @@ const ARROW_ICON = (
 
 export function Resume() {
   return (
-    <Section id="resume" number="§06" title="Resume">
+    <Section id="resume" number="06" title="Resume">
       <Reveal className={styles.panel}>
         <div className={styles.left}>
-          <h3>Full résumé, one file.</h3>
+          <h3>Full resume, one file.</h3>
           <p>
-            Experience, technical skills, key projects, and education — the same source of truth
+            Experience, technical skills, key projects, and education - the same source of truth
             this site is built from.
           </p>
-          <p className={styles.meta}>FORMAT: PDF &nbsp;·&nbsp; 2 PAGES</p>
+          {/* <p className={styles.meta}>FORMAT: PDF &nbsp;·&nbsp; 2 PAGES</p> */}
         </div>
         <div className={styles.actions}>
           <Button href="/resume.pdf" external icon={ARROW_ICON}>
-            View résumé
+            View resume
           </Button>
           <Button href="/resume.pdf" variant="ghost" download>
             Download PDF

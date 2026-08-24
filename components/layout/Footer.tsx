@@ -10,7 +10,6 @@ export function Footer() {
         <span>
           © <span suppressHydrationWarning>{year}</span> Roland Uchenna Oodo
         </span>
-        <span>Built with Fraunces, Public Sans &amp; IBM Plex Mono</span>
         <a href="#top">Back to top ↑</a>
       </Container>
     </footer>

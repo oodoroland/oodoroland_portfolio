@@ -5,9 +5,9 @@ export function Engineering() {
   return (
     <Section
       id="engineering"
-      number="§04"
+      number="04"
       title="Engineering"
-      lede="The stack, cross-sectioned — from interface to the decisions underneath. Select a layer to open it."
+      lede="The stack, cross-sectioned - from interface to the decisions underneath. Select a layer to open it."
     >
       <EngineeringStack />
     </Section>

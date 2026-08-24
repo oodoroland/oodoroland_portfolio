@@ -5,7 +5,7 @@ import styles from "./Education.module.css";
 
 export function Education() {
   return (
-    <Section id="education" number="§05" title="Education">
+    <Section id="education" number="05" title="Education">
       {EDUCATION_ENTRIES.map((entry) => (
         <Reveal key={entry.degree} className={styles.row}>
           <span className={`${styles.period} mono`}>{entry.period}</span>

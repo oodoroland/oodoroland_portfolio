@@ -33,7 +33,7 @@ export function ExperienceLog() {
           >
             <span className={styles.main}>
               <span className={styles.role}>
-                {entry.role} <span className={styles.co}>— {entry.company}</span>
+                {entry.role} <span className={styles.co}>- {entry.company}</span>
                 {entry.current && <span className={styles.currentDot} title="Current" />}
               </span>
               <span className={styles.period}>{entry.period}</span>
@@ -53,7 +53,7 @@ export function ExperienceLog() {
               <div className={styles.detailHead}>
                 <div>
                   <h3>
-                    {entry.role} <span className={styles.co}>— {entry.company}</span>
+                    {entry.role} <span className={styles.co}>- {entry.company}</span>
                   </h3>
                   <p className={styles.context}>{entry.context}</p>
                 </div>

@@ -37,7 +37,7 @@ export function SiteNav() {
       <Container className={styles.inner}>
         <a href="#top" className={styles.brand}>
           <Image src="/oodor.png" alt="Roland Oodo" width={679} height={162} className={styles.logo} priority />
-          <span className={styles.role}>/ Software Engineer</span>
+          {/* <span className={styles.role}>/ Software Engineer</span> */}
         </a>
 
         <nav className={styles.links} aria-label="Primary">
