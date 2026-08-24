@@ -48,7 +48,7 @@
 
 @keyframes flow {
   to {
-    stroke-dashoffset: -400;
+    stroke-dashoffset: -480;
   }
 }
 
