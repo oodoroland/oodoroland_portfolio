@@ -17,11 +17,11 @@ const ARROW_ICON = (
 
 export function Contact() {
   return (
-    <Section id="contact" number="§07" title="Contact">
+    <Section id="contact" number="07" title="Contact">
       <Reveal className={styles.grid}>
         <p className={styles.lead}>
-          Open to remote roles and relocation to Ireland<span className={styles.amp}>.</span> Reach
-          out directly.
+          Open to remote roles worldwide, and on-site opportunities where it makes sense
+          <span className={styles.amp}>.</span> Reach out directly.
         </p>
         <div className={styles.links}>
           {CONTACT_LINKS.map((link) => (
