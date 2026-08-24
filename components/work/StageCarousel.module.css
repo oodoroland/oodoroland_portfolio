@@ -165,7 +165,7 @@
 }
 
 .bullets li strong {
-  color: var(--text);
+  color: var(--emphasis);
   font-weight: 600;
 }
 
