@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
-import { SystemDiagram } from "./SystemDiagram";
+import { SystemWeave } from "./SystemWeave";
 import styles from "./Hero.module.css";
 
 const ARROW_ICON = (
@@ -22,16 +22,16 @@ export function Hero() {
         <div className={styles.copy}>
           <p className={styles.eyebrow}>
             <span className={styles.dot} />
-            Software Engineer — Systems &amp; Infrastructure
+            <span className={styles.software_title}>Software Engineer</span> - Systems &amp; Infrastructure
           </p>
-          <h1>Roland Uchenna Oodo</h1>
+          <h1>Roland Oodo</h1>
           <p className={styles.sub}>
-            I build production systems for startups and growing businesses — API, database,
+            I build production systems for startups and growing businesses - API, database,
             frontend, payments, and the infrastructure they run on.{" "}
             <em>Not just the code. The system.</em>
           </p>
 
-          <div className={styles.facts}>
+          {/* <div className={styles.facts}>
             <div>
               <span className={styles.label}>LOCATION</span>
               <span>Nigeria · remote · open to relocation (Ireland)</span>
@@ -44,19 +44,19 @@ export function Hero() {
               <span className={styles.label}>CURRENTLY</span>
               <span>Co-Founder &amp; Technical Lead, Servyst</span>
             </div>
-          </div>
+          </div> */}
 
           <div className={styles.cta}>
             <Button href="#work" icon={ARROW_ICON}>
               View selected work
             </Button>
             <Button href="/resume.pdf" variant="ghost" external>
-              Download résumé
+              Download resume
             </Button>
           </div>
         </div>
 
-        <SystemDiagram />
+        <SystemWeave />
       </Container>
       <p className={styles.scroll}>SCROLL</p>
     </section>
