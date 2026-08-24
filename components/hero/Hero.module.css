@@ -75,7 +75,7 @@
 .sub em {
   font-family: var(--serif);
   font-style: italic;
-  color: var(--text);
+  color: var(--emphasis);
 }
 
 .facts {
@@ -94,6 +94,10 @@
   gap: 14px;
   font-size: 13.5px;
   color: var(--text);
+}
+
+.software_title{
+  color: var(--accent);
 }
 
 .label {
