@@ -1,5 +1,5 @@
-const VIEW_WIDTH = 400;
-const VIEW_HEIGHT = 520;
+const VIEW_WIDTH = 440;
+const VIEW_HEIGHT = 340;
 const SAMPLES = 48;
 
 function buildWavePath(phase: number, amplitude: number, centerX: number, cycles: number): string {
@@ -21,9 +21,9 @@ export interface WeaveStrand {
 }
 
 export const WEAVE_STRANDS: WeaveStrand[] = [
-  { id: "strand-1", d: buildWavePath(0, 68, 176, 2.4) },
-  { id: "strand-2", d: buildWavePath(Math.PI * 0.4, 58, 196, 2.4) },
-  { id: "strand-3", d: buildWavePath(Math.PI * 0.8, 48, 208, 2.4) },
-  { id: "strand-4", d: buildWavePath(Math.PI * 1.2, 62, 190, 2.4) },
-  { id: "strand-5", d: buildWavePath(Math.PI * 1.6, 54, 204, 2.4) },
+  { id: "strand-1", d: buildWavePath(0, 46, 196, 1.6) },
+  { id: "strand-2", d: buildWavePath(Math.PI * 0.4, 40, 216, 1.6) },
+  { id: "strand-3", d: buildWavePath(Math.PI * 0.8, 32, 228, 1.6) },
+  { id: "strand-4", d: buildWavePath(Math.PI * 1.2, 42, 210, 1.6) },
+  { id: "strand-5", d: buildWavePath(Math.PI * 1.6, 36, 224, 1.6) },
 ];
