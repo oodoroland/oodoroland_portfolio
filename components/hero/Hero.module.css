@@ -35,6 +35,7 @@
     max-width: 380px;
     margin: 0 auto 8px;
   }
+
 }
 
 .copy h1 {
@@ -50,18 +51,17 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted);
-  display: flex;
-  align-items: center;
-  gap: 10px;
   margin-bottom: 2px;
 }
 
 .dot {
+  display: inline-block;
+  vertical-align: middle;
   width: 5px;
   height: 5px;
   border-radius: 50%;
   background: var(--accent);
-  flex: none;
+  margin-right: 10px;
 }
 
 .sub {
