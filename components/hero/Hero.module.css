@@ -31,11 +31,8 @@
   }
 
   .grid > :last-child {
-    order: -1;
-    max-width: 380px;
-    margin: 0 auto 8px;
+    display: none;
   }
-
 }
 
 .copy h1 {

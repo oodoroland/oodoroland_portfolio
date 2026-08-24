@@ -11,7 +11,7 @@ export function SystemWeave() {
           <path key={strand.id} d={strand.d} className={`${styles.strand} ${STRAND_CLASSES[index]}`} />
         ))}
       </svg>
-      <p className={styles.caption}>FIG. 01 — MANY DISCIPLINES, ONE SYSTEM</p>
+      <p className={styles.caption}>FIG. 01 — FIVE THREADS, ONE SYSTEM</p>
     </div>
   );
 }
