@@ -51,11 +51,3 @@
     stroke-dashoffset: -480;
   }
 }
-
-.caption {
-  margin-top: 14px;
-  font-size: 10.5px;
-  letter-spacing: 0.1em;
-  color: var(--muted2);
-  text-align: center;
-}
