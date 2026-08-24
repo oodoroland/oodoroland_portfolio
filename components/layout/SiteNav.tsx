@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { useActiveSection } from "@/hooks/useActiveSection";
@@ -35,7 +36,8 @@ export function SiteNav() {
     <header className={styles.nav}>
       <Container className={styles.inner}>
         <a href="#top" className={styles.brand}>
-          Roland <span className={styles.role}>/ Software Engineer</span>
+          <Image src="/oodor.png" alt="Roland Oodo" width={679} height={162} className={styles.logo} priority />
+          <span className={styles.role}>/ Software Engineer</span>
         </a>
 
         <nav className={styles.links} aria-label="Primary">
@@ -57,7 +59,7 @@ export function SiteNav() {
         <div className={styles.cta}>
           <span className={styles.resumeLink}>
             <Button href="/resume.pdf" variant="ghost" size="compact" external>
-              Résumé
+              Resume
             </Button>
           </span>
           <button
