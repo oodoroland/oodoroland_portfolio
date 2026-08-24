@@ -102,7 +102,7 @@
 
 .label {
   font-family: var(--mono);
-  color: var(--muted2);
+  color: var(--muted);
   font-size: 11px;
   letter-spacing: 0.08em;
   padding-top: 2px;
